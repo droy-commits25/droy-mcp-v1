@@ -1,0 +1,19 @@
+{
+  "name": "@certinia/salesforce-mcp",
+  "version": "1.0.0",
+  "description": "MCP server providing Claude with structured access to Certinia's Salesforce org — community ideas, PREs, cases, and accounts",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "salesforce", "certinia", "claude"],
+  "license": "MIT"
+}
